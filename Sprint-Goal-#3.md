@@ -18,3 +18,12 @@
 
 * A working game that uses all animations and appears somewhat presentable.
 * Polishing, adding menus, text, and sound effects will follow the MVP.
+
+Idle animation gif:
+https://drive.google.com/file/d/1dYGXCeACxpHvqnTiuSUNStBHO4kIsM_X/view?usp=sharing
+
+Running animation gif:
+https://drive.google.com/file/d/1ze-fZWm-Ik36lanvXhVAMk-yhmdiqIKt/view?usp=sharing
+
+"Death" animation gif:
+https://drive.google.com/file/d/1X7kWCvvRGDfKfwlFcrx160XoeI0iMLNR/view?usp=sharing
