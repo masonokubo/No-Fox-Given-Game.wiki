@@ -6,6 +6,5 @@ Open scene 'FoxRunScene' and hit the play button.
 `Final Steps`
 * Widen the environment to better fit the amount of movement the Fox makes
 * Fix animations and include the 'death' animation
-* More interesting text
 * More interesting textures for the path and environment
-* Create different obstacles and collectibles
+* Quality of life changes to the controls and speed of the game
